@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrainBuzz - Interactive Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <header>
+            <h1>🧠 BrainBuzz</h1>
+            <p>Test Your Knowledge!</p>
+        </header>
+
+        <div class="quiz-box">
+
+            <div class="quiz-info">
+                <span id="question-number">Question 1 of 5</span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h2 id="question">Question will appear here</h2>
+
+            <div id="answer-buttons">
+                <label class="answer-option">
+                    <input type="radio" name="answer" value="0">
+                    <span>Option 1</span>
+                </label>
+
+                <label class="answer-option">
+                    <input type="radio" name="answer" value="1">
+                    <span>Option 2</span>
+                </label>
+
+                <label class="answer-option">
+                    <input type="radio" name="answer" value="2">
+                    <span>Option 3</span>
+                </label>
+
+                <label class="answer-option">
+                    <input type="radio" name="answer" value="3">
+                    <span>Option 4</span>
+                </label>
+            </div>
+
+            <button id="next-button">Next Question →</button>
+
+            <div id="result" class="hidden">
+                <h2>Quiz Completed! 🎉</h2>
+                <p id="final-score"></p>
+                <button id="restart-button">Restart Quiz ↻</button>
+            </div>
+
+        </div>
+
+        <footer>
+            Made with ❤️ | BrainBuzz Quiz
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
